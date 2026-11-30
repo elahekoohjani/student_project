@@ -1,2 +1,2 @@
 # Student Project
-A simple python project for learning git and github
+A project for learning data eng
